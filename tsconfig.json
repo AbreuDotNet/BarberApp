@@ -1,0 +1,24 @@
+{
+    "extends": "@tsconfig/react-native/tsconfig.json",
+    "compilerOptions": {
+        "strict": true,
+        "baseUrl": "./",
+        "paths": {
+            "@core/*": [
+                "src/core/*"
+            ],
+            "@data/*": [
+                "src/data/*"
+            ],
+            "@presentation/*": [
+                "src/presentation/*"
+            ],
+            "@features/*": [
+                "src/features/*"
+            ],
+            "@shared/*": [
+                "src/shared/*"
+            ]
+        }
+    }
+}
